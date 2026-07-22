@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Tracked reference copy. The LIVE copy runs from
+     ~/Library/LaunchAgents/com.ethan.decagon-weekly-review.plist
+     Reload after editing the live copy:
+       launchctl unload ~/Library/LaunchAgents/com.ethan.decagon-weekly-review.plist
+       launchctl load  -w ~/Library/LaunchAgents/com.ethan.decagon-weekly-review.plist -->
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+  <key>Label</key><string>com.ethan.decagon-weekly-review</string>
+  <key>ProgramArguments</key>
+  <array>
+    <string>/bin/bash</string>
+    <string>/Users/ethan/Documents/GitHub/obsidian-kb/decagon-kb/_automation/friday-review.sh</string>
+  </array>
+  <key>StartCalendarInterval</key>
+  <dict>
+    <key>Weekday</key><integer>5</integer>
+    <key>Hour</key><integer>9</integer>
+    <key>Minute</key><integer>0</integer>
+  </dict>
+  <key>StandardOutPath</key><string>/Users/ethan/Documents/GitHub/obsidian-kb/decagon-kb/_reviews/.launchd.out.log</string>
+  <key>StandardErrorPath</key><string>/Users/ethan/Documents/GitHub/obsidian-kb/decagon-kb/_reviews/.launchd.err.log</string>
+  <key>RunAtLoad</key><false/>
+</dict>
+</plist>

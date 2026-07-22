@@ -47,7 +47,7 @@ cd "/Users/ethan/Documents/GitHub/obsidian-kb/decagon-kb" && python3 - <<'PY'
 import re, os, glob, collections
 def notes():
     for p in glob.glob('**/*.md', recursive=True):
-        if '/.obsidian/' in p or p.startswith('_templates/'): continue
+        if '/.obsidian/' in p or p.startswith(('_templates/','_reviews/','_automation/')): continue
         yield p
 # targets (basename w/ + w/o ext) + aliases
 targets=set()
@@ -98,6 +98,28 @@ PY
 > New domain? Add it to the `DOM` set here **and** in [[Vault Conventions]] before using it — keeps the vocabulary controlled.
 
 ---
+
+## Automated Friday prep (launchd)
+A macOS **launchd** agent runs a **deterministic, prep-only** job every **Friday 09:00** (`com.ethan.decagon-weekly-review`). It does *not* run an agent or edit knowledge notes.
+
+**What it does:** `_automation/weekly_prep.py` writes `_reviews/Review-<date>.md` (graph + tag audits, orphans, and the full inbox digest with `Proposed disposition: (pending)` lines) → `git commit` checkpoint → macOS notification. You then open the report and run **this interactive review** to fill the dispositions and distill.
+
+**Files:** `_automation/friday-review.sh` (wrapper) · `_automation/weekly_prep.py` (report generator) · `_automation/com.ethan.decagon-weekly-review.plist` (tracked copy; live copy in `~/Library/LaunchAgents/`). Logs: `_reviews/.last-run.log`, `_reviews/.launchd.*.log`.
+
+**Operate it:**
+```bash
+# run it now (manual test)
+bash "/Users/ethan/Documents/GitHub/obsidian-kb/decagon-kb/_automation/friday-review.sh"
+# change the time: edit Hour/Minute (and Weekday 5=Fri) in the live plist, then:
+launchctl unload ~/Library/LaunchAgents/com.ethan.decagon-weekly-review.plist
+launchctl load  -w ~/Library/LaunchAgents/com.ethan.decagon-weekly-review.plist
+# disable entirely:
+launchctl unload ~/Library/LaunchAgents/com.ethan.decagon-weekly-review.plist
+```
+> Requirement: the Mac must be **awake** at the scheduled time (launchd runs a missed job on next wake). The job only **commits locally** — pushing to GitHub stays with GitHub Desktop / you.
+
+> [!tip] Optional: auto-drafted proposals
+> If you'd rather the dispositions be pre-filled *before* you sit down, the wrapper can call a headless Claude to draft them — but that requires running an unattended agent with its approval gate disabled (`--dangerously-skip-permissions`). It's **off by default** for safety; ask to enable it and authorize that explicitly.
 
 ## Appendix — optional live queries (require the Dataview plugin, not currently installed)
 ```dataview
