@@ -116,7 +116,12 @@ launchctl load  -w ~/Library/LaunchAgents/com.ethan.decagon-weekly-review.plist
 # disable entirely:
 launchctl unload ~/Library/LaunchAgents/com.ethan.decagon-weekly-review.plist
 ```
-> Requirement: the Mac must be **awake** at the scheduled time (launchd runs a missed job on next wake). The job only **commits locally** — pushing to GitHub stays with GitHub Desktop / you.
+> Requirement: the Mac must be **awake** at the scheduled time (launchd runs a missed job on next wake). The job commits locally **and best-effort pushes to GitHub** (offsite backup). Push is non-fatal — if auth isn't set up it logs `local-only` and moves on.
+
+**One-time push auth** (git CLI has no stored GitHub credential yet). Do one of:
+- `brew install gh && gh auth login && gh auth setup-git` *(cleanest)*, or
+- create a GitHub **Personal Access Token** (repo scope) and run `git push` once, entering your username + the PAT as the password — the repo-local `osxkeychain` helper stores it thereafter.
+Until then the Friday commit still runs (your safety net); only the push no-ops.
 
 > [!tip] Optional: auto-drafted proposals
 > If you'd rather the dispositions be pre-filled *before* you sit down, the wrapper can call a headless Claude to draft them — but that requires running an unattended agent with its approval gate disabled (`--dangerously-skip-permissions`). It's **off by default** for safety; ask to enable it and authorize that explicitly.
