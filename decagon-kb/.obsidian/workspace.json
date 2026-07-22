@@ -1,0 +1,226 @@
+{
+  "main": {
+    "id": "a7c61c8ed47201e4",
+    "type": "split",
+    "children": [
+      {
+        "id": "45df75beb8c2b3a1",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "95f23ff9a662253d",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "2-Permanent/Decagon Integration Mechanisms.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Decagon Integration Mechanisms"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "c484dd20bd7fafcf",
+    "type": "split",
+    "children": [
+      {
+        "id": "9fddbe4b4f43b713",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "49385c8e0460a03d",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "eb20a9fa84522b64",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "5f9e62c6219c59e2",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "896f3f7ecd82cdf3",
+    "type": "split",
+    "children": [
+      {
+        "id": "ee2de7cba70cac19",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "65ded3d073c952fa",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "2-Permanent/Decagon Integration Mechanisms.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks for Decagon Integration Mechanisms"
+            }
+          },
+          {
+            "id": "74ca4a9ecd9011fb",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "2-Permanent/Decagon Integration Mechanisms.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links from Decagon Integration Mechanisms"
+            }
+          },
+          {
+            "id": "6d02c96940ea3511",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "9408b6ce9945dddc",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "All properties"
+            }
+          },
+          {
+            "id": "6e8cd33d0f56eaa8",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "2-Permanent/Decagon Integration Mechanisms.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline of Decagon Integration Mechanisms"
+            }
+          }
+        ],
+        "currentTab": 2
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false
+    }
+  },
+  "active": "95f23ff9a662253d",
+  "lastOpenFiles": [
+    "1-Literature/Fortune 500 Sierra Implementation Observations.md",
+    "1-Literature/Decagon Docs — Integrations & Auth.md",
+    "2-Permanent/Decagon Integration Mechanisms.md",
+    "_maps/Weekly Review.md",
+    "0-Fleeting/Integration Complexity.md",
+    "2-Permanent/Tools and Integrations.md",
+    "2-Permanent/Integration Debt.md",
+    "2-Permanent/CX Maturity Curve.md",
+    "_templates/Fleeting Note.md",
+    "0-Fleeting/About Fleeting Notes.md",
+    "_maps/Vault Conventions.md",
+    "_maps/New Source Checklist.md",
+    "_templates/Literature Note.md",
+    "_templates/Permanent Note.md",
+    "_templates",
+    "1-Literature/CX Reference Architecture.md",
+    "2-Permanent/AOP.md",
+    "1-Literature/Conversational Design Training Session.md",
+    "1-Literature/Sutter Health - Decagon Presentation and Demo for Jerry.md",
+    "Ship Ideas/Demo Prep Skeleton.md",
+    "_maps/Home.md",
+    "_maps",
+    "_attachments/cx-infrastructure-guide_v2.html",
+    "_attachments/Conversational Design Training Session.pdf",
+    "_attachments",
+    "3-Working/SimplePay Demo Script.md",
+    "3-Working/Demo Prep Skeleton.md",
+    "3-Working",
+    "2-Permanent/Watchtowers.md",
+    "2-Permanent/Voice-to-Voice Latency.md",
+    "2-Permanent/Supervisor Models.md",
+    "2-Permanent/Simulations and Evals.md",
+    "2-Permanent",
+    "1-Literature",
+    "0-Fleeting",
+    "Product Best Practices/Conversational Design Training Session.pdf"
+  ]
+}
