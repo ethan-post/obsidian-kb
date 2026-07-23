@@ -11,7 +11,7 @@
       "query": "path:1-Literature  ",
       "color": {
         "a": 1,
-        "rgb": 65378
+        "rgb": 25343
       }
     },
     {
@@ -25,7 +25,7 @@
       "query": "path:0-Fleeting  ",
       "color": {
         "a": 1,
-        "rgb": 15466475
+        "rgb": 16711680
       }
     }
   ],
@@ -39,6 +39,6 @@
   "repelStrength": 10,
   "linkStrength": 1,
   "linkDistance": 250,
-  "scale": 0.9813359780513927,
+  "scale": 0.823211652343061,
   "close": true
 }
