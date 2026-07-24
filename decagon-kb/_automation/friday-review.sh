@@ -34,7 +34,11 @@ else
 fi
 
 # notify
-osascript -e "display notification \"Review-$DATE ready — ${INBOX} note(s) · ${PUSH}\" with title \"Decagon KB · Weekly Review\"" >/dev/null 2>&1 || true
+: # disabled #osascript -e "display notification \"Review-$DATE ready — ${INBOX} note(s) · ${PUSH}\" with title \"Decagon KB · Weekly Review\"" >/dev/null 2>&1 || true
 
 echo "===== done $(date) ====="
 } >> "$LOG" 2>&1
+
+/opt/homebrew/bin/terminal-notifier -title "Decagon Weekly Review" -message "Tap to open the review" -open "obsidian://open?vault=decagon-kb" -sender com.apple.Terminal
+
+/opt/homebrew/bin/terminal-notifier -title "Decagon Weekly Review" -message "Tap to open the review" -open "obsidian://open?vault=decagon-kb" -sender com.apple.Terminal
