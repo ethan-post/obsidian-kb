@@ -39,6 +39,5 @@ fi
 echo "===== done $(date) ====="
 } >> "$LOG" 2>&1
 
-/opt/homebrew/bin/terminal-notifier -title "Decagon Weekly Review" -message "Tap to open the review" -open "obsidian://open?vault=decagon-kb" -sender com.apple.Terminal
 
-/opt/homebrew/bin/terminal-notifier -title "Decagon Weekly Review" -message "Tap to open the review" -open "obsidian://open?vault=decagon-kb" -sender com.apple.Terminal
+NB="$(ls -t "$HOME/Documents/GitHub/obsidian-kb/decagon-kb/_reviews"/*.md 2>/dev/null | head -1)"; /opt/homebrew/bin/terminal-notifier -title "Decagon Weekly Review" -message "Tap to open this weeks review" -open "obsidian://open?path=${NB// /%20}"
