@@ -10,7 +10,7 @@ tags:
 
 The **blueprint for an [[AOP]]** — the artifact produced *before* building an agent. Introduced in [[Conversational Design Training Session]] as the cornerstone of Decagon's agent-build process. Required for competitive deals and complex AOPs on $1M+ accounts.
 
-**What a CDD contains:** business context & success metrics · customer reference materials · scope / intents / resolution paths · a happy-path transcript · business logic (pseudo-AOP).
+**What a CDD contains:** business context & success metrics · customer reference materials · scope / [[Intent vs Scenario|intents]] / resolution paths · a happy-path transcript · business logic (pseudo-AOP).
 
 **What to collect from the customer (6 inputs):** problem statement · SOPs & business logic · customer API docs · historical transcripts · success metrics ([[Deflection]], [[CX Metrics|CSAT]], resolution targets) · intent-volume data (high-frequency vs edge cases).
 

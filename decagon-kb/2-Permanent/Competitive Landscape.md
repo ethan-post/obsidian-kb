@@ -17,4 +17,4 @@ A running map of who Decagon is compared against and the angle for each. Grows a
 
 **See in:** [[Fortune 500 Sierra Implementation Observations]] · [[Sutter Health - Decagon Presentation and Demo for Jerry]]
 
-**Related:** [[Point Solution vs Platform]] · [[AI Layer vs Rip-and-Replace]] · [[Multi-Model Cascade]]
+**Related:** [[Point Solution vs Platform]] · [[AI Layer vs Rip-and-Replace]] · [[Multi-Model Cascade]] · [[Buyer Personas]]

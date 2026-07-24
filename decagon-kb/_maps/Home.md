@@ -25,13 +25,13 @@ The index for my SE ramp knowledge base. **Folders track a note's processing sta
 [[AOP]] · [[Tools and Integrations]] · [[Decagon Integration Mechanisms]] · [[Knowledge Base]] · [[Guardrails and Guidelines]] · [[Supervisor Models]] · [[Multi-Model Cascade]] · [[Duet]] · [[Simulations and Evals]] · [[Watchtowers]] · [[Glass Box]]
 
 **Conversation design**
-[[Conversation Design Doc (CDD)]] · [[Conversation Design Principles]]
+[[Conversation Design Doc (CDD)]] · [[Conversation Design Principles]] · [[Intent vs Scenario]]
 
 **CX domain**
 [[Deflection]] · [[Escalation]] · [[CX Maturity Curve]] · [[CX Metrics]] · [[Omnichannel and User Memory]] · [[Customer Service Infrastructure]] · [[Integration Debt]]
 
 **Strategy & positioning**
-[[AI Layer vs Rip-and-Replace]] · [[Point Solution vs Platform]] · [[Natural Language vs Black-Box Building]] · [[Competitive Landscape]]
+[[AI Layer vs Rip-and-Replace]] · [[Point Solution vs Platform]] · [[Natural Language vs Black-Box Building]] · [[Competitive Landscape]] · [[Buyer Personas]]
 
 **Voice technology**
 [[Voice-to-Voice Latency]] · [[Cascaded vs Speech-to-Speech]]

@@ -25,4 +25,4 @@ What makes a *great* AI-agent conversation ([[Conversational Design Training Ses
 
 **See in:** [[Conversational Design Training Session]] · echoes the human-conversation nuances in [[Voice and Voice Agents - An Illustrated Primer]] (turn-taking, interruptions, transcription errors)
 
-**Related:** [[Conversation Design Doc (CDD)]] · [[AOP]] · [[Cascaded vs Speech-to-Speech]]
+**Related:** [[Conversation Design Doc (CDD)]] · [[AOP]] · [[Cascaded vs Speech-to-Speech]] · [[Intent vs Scenario]]

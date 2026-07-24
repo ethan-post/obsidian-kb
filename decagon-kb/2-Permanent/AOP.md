@@ -21,7 +21,7 @@ The core Decagon primitive. An AOP is the AI-agent equivalent of a human **SOP**
 
 **See in:** [[SimplePay Demo Script]] (AOP building block) · [[Sutter Health - Decagon Presentation and Demo for Jerry]] (plain-English outbound procedure) · [[cx-infrastructure-guide]] (glossary definition)
 
-**Related:** [[Deflection]] · [[Glass Box]] · [[Omnichannel and User Memory]]
+**Related:** [[Deflection]] · [[Glass Box]] · [[Omnichannel and User Memory]] · [[Intent vs Scenario]]
 
 ## My Take
 - **Execs/Risk:** "Your procedure on day one. No black-box. Fully auditable."
