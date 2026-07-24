@@ -1,18 +1,22 @@
 #!/bin/bash
-# Friday Weekly Review — PROPOSE phase (autonomous, fully headless via launchd).
+# Friday Weekly Review — autonomous cleanup (fully headless via launchd).
+#
+# Runs the vault's own runbook (_maps/Weekly Review.md) end to end with a headless
+# Claude that ACTUALLY makes the changes — processes the fleeting inbox, distills &
+# backlinks, MOC upkeep, tag/frontmatter fixes, graph validation — then writes a
+# detailed "what I did" report into the vault and commits everything.
+#
+# Git is the review + rollback mechanism:
+#   - a checkpoint commit is made BEFORE the run (clean "before" point)
+#   - all changes + the report are committed AFTER (one reviewable diff)
+#   - the report ends with copy-paste commands to inspect or revert the whole run
 #
 # Pipeline:
-#   1. weekly_prep.py           -> deterministic base report (audits + inbox digest)
-#   2. claude -p (PROPOSE-ONLY) -> fills dispositions + drafts a checkbox approval list
-#                                  INTO the report ONLY. Never touches knowledge notes.
-#   3. git commit + best-effort push (reversible checkpoint / offsite backup)
-#   4. terminal-notifier        -> deep-links to this week's report
-#
-# You then open the report, tick the boxes you approve (edit freely), and run
-# _automation/friday-apply.sh to execute ONLY the approved items on a git branch.
-#
-# Degrades safely: if the Claude step can't run (not installed / not authed / errors),
-# you still get the deterministic prep report + commit + notification.
+#   1. git checkpoint (records the pre-run HEAD as the rollback anchor)
+#   2. claude -p  -> executes the runbook, applies changes, writes _reviews/Review-<date>.md
+#      (falls back to a deterministic prep-only report if Claude is unavailable)
+#   3. append review/rollback footer -> git commit -> best-effort push
+#   4. terminal-notifier -> deep-links to the report
 #
 # Everything launchd calls is by ABSOLUTE path (launchd PATH is minimal).
 set -uo pipefail
@@ -28,70 +32,78 @@ mkdir -p _reviews
 LOG="_reviews/.last-run.log"
 REPORT="_reviews/Review-$DATE.md"
 
-read -r -d '' PROPOSE_PROMPT <<PROMPT || true
-You are running the autonomous Friday Weekly Review — PROPOSE-ONLY phase — on the
-Obsidian vault at $VAULT (current working directory).
+read -r -d '' RUN_PROMPT <<PROMPT || true
+You are running the autonomous weekly Weekly Review on the Obsidian vault at $VAULT
+(your current working directory). Follow the runbook "_maps/Weekly Review.md", the
+conventions "_maps/Vault Conventions.md", and the structures in "_templates/".
 
-Follow the runbook at "_maps/Weekly Review.md" and the conventions at
-"_maps/Vault Conventions.md". This week's deterministic prep report already exists at
-"$REPORT" (graph + tag audits and the raw fleeting inbox digest).
+This run is AUTONOMOUS: there is no interactive approval step. Execute the runbook's full
+procedure and ACTUALLY apply the changes to the vault. Git is the safety net — everything
+you do is committed and reversible by Ethan afterward, so act decisively but conservatively
+(prefer the obvious, well-supported change; when a call is genuinely ambiguous, leave the
+note as-is and note it in the report rather than guessing).
 
-This phase PROPOSES; it does NOT apply. HARD RULES — do not break these:
-- The ONLY file you may create, edit, move, or delete is "$REPORT".
-- Do NOT create, move, rename, delete, or overwrite ANY note anywhere else in the vault.
-- Do NOT run git. Everything must stay reversible and await Ethan's approval.
+Apply, in order:
+1. Inbox: for every note in "0-Fleeting/" except "About Fleeting Notes.md", decide its fate
+   per runbook step 1 — promote to "1-Literature/" (about a source) or "2-Permanent/" (a
+   durable idea in Ethan's words), creating the target note from "_templates/" and then
+   REMOVING the fleeting note; or delete it if it has served its purpose.
+2. Distill & backlink (step 2): keep each note atomic; add "See in" (sources) and "Related"
+   (siblings); add inline [[links]] anywhere in the vault that now mentions the concept.
+3. MOC upkeep (step 3): register new permanent notes in [[Home]] ("_maps/Home.md"); if a
+   "domain/" now exceeds ~15 notes, spin up a domain MOC and link it from Home.
+4. Evolve (step 4): promote any substantive "## My take" into its own POV permanent note;
+   if a source contradicts an existing note, edit the note.
+5. Validate (step 5): run the two audit scripts in the runbook (graph health + tag hygiene).
 
-Edit "$REPORT" as follows:
-1. For each note under "## Inbox — to distill", replace
-   "**Proposed disposition:** _(pending)_" with a concrete recommendation following the
-   runbook's step 1 (promote to literature or permanent with a proposed title + target
-   folder, merge into a named existing note, or delete) plus a one-line rationale. If you
-   propose promoting a note, draft the FULL proposed note (frontmatter + body per
-   "_templates/") inside a fenced \`\`\` block right there so Ethan can review it verbatim.
-2. Based on the audits and runbook steps 2-4, propose any backlinks, MOC/Home updates,
-   and frontmatter/tag fixes that keep the graph alive.
-3. Append this section at the end (leave EVERY box UNCHECKED):
-
-## Proposed changes (check to approve, then run friday-apply.sh)
-- [ ] <ACTION>: <one concrete file operation with exact source/target paths>
-
-   Each item must be a SINGLE concrete operation the apply phase can execute
-   unambiguously, e.g.:
-   - "CREATE 2-Permanent/Intent vs Scenario.md from the draft above, then DELETE 0-Fleeting/Intent vs Scenario.md"
-   - "ADD backlink [[Intent vs Scenario]] under Related in 2-Permanent/Some Note.md"
-   - "SET frontmatter tags of 3-Working/Foo.md to: kind/working, domain/cx"
-   Reference the drafts you wrote above so apply has the exact content.
-
-Do not print anything except a one-line summary when finished.
+Then OVERWRITE "$REPORT" with a detailed record titled "# Weekly Review — $DATE (autonomous run)":
+- "## Summary" — a bullet for EVERY change you made, with exact paths: notes created /
+  promoted / moved / deleted, backlinks added (and in which files), Home/MOC updates,
+  and any tag/frontmatter fixes. If you changed nothing, say so plainly.
+- "## Graph health (after)" — the output of audit script A.
+- "## Tag hygiene (after)" — the output of audit script B.
+- "## Judgment calls & left for Ethan" — anything ambiguous you decided and why, and
+  anything you deliberately did NOT touch.
+Be specific and factual so Ethan can review the diff or roll back. Do NOT run any git
+commands — the wrapper handles the commit. Print a one-line summary when finished.
 PROMPT
 
 {
-echo "===== friday-review (propose) $(date) ====="
+echo "===== friday-review (autonomous) $(date) ====="
 
-# 1. deterministic prep: audits + inbox digest -> $REPORT (always runs; safe baseline)
-python3 _automation/weekly_prep.py "$DATE" || echo "prep script error"
+# 1. rollback anchor: commit any pending work so the run starts from a clean point
+git add -A && git commit -q -m "Checkpoint before weekly review — $DATE" && echo "checkpointed" || echo "nothing to checkpoint"
+BEFORE="$(git rev-parse HEAD)"
+echo "before: $BEFORE"
 
-INBOX=$(find 0-Fleeting -maxdepth 1 -name '*.md' ! -name 'About Fleeting Notes.md' 2>/dev/null | wc -l | tr -d ' ')
-echo "inbox: $INBOX"
-
-# 2. headless Claude PROPOSE-ONLY pass (fills dispositions + approval checklist).
-#    Only edits $REPORT; on any failure the report stays prep-only.
-AI="prep-only (Claude step unavailable)"
-if [ -x "$CLAUDE" ]; then
-  if "$CLAUDE" -p "$PROPOSE_PROMPT" --dangerously-skip-permissions; then
-    AI="proposals drafted ✅"; echo "claude propose ok"
-  else
-    echo "claude propose failed (rc=$?); report is prep-only"
-  fi
+# 2. autonomous run: Claude executes the runbook + writes the report.
+#    On any failure, degrade to the deterministic prep-only report so you still get something.
+if [ -x "$CLAUDE" ] && "$CLAUDE" -p "$RUN_PROMPT" --dangerously-skip-permissions; then
+  echo "claude autonomous run ok"
 else
-  echo "claude not found at $CLAUDE; report is prep-only"
+  echo "claude unavailable/failed (rc=$?) — falling back to prep-only report"
+  python3 _automation/weekly_prep.py "$DATE" || echo "prep fallback error"
 fi
-echo "ai: $AI"
 
-# 3. commit checkpoint (primary safety net: every run is a reviewable local diff)
-git add -A && git commit -q -m "Weekly review prep (proposals) — $DATE" && echo "committed" || echo "nothing to commit"
+# 3a. append the review/rollback footer to the report
+if [ -f "$REPORT" ]; then
+  {
+    echo ""
+    echo "---"
+    echo "## How to review / roll back"
+    echo "This run's work is the commit(s) after \`${BEFORE}\`."
+    echo '```bash'
+    echo "# see everything this run changed:"
+    echo "git -C \"$VAULT\" diff ${BEFORE} HEAD"
+    echo "# roll the entire run back (safe, creates a revert commit):"
+    echo "git -C \"$VAULT\" revert --no-edit ${BEFORE}..HEAD"
+    echo '```'
+    echo "Or just tweak the notes directly in Obsidian — they are already in the vault."
+  } >> "$REPORT"
+fi
 
-# 4. best-effort push to GitHub (offsite backup; never fatal)
+# 3b. commit applied changes + report (one reviewable diff), then best-effort push
+git add -A && git commit -q -m "Weekly review — $DATE (autonomous)" && echo "committed" || echo "nothing to commit"
 if git push --quiet 2>>"$LOG"; then
   echo "pushed"
 else
@@ -101,8 +113,8 @@ fi
 echo "===== done $(date) ====="
 } >> "$LOG" 2>&1
 
-# 5. notify — deep-link to newest report. KEEP working: no -sender flag.
+# 4. notify — deep-link to newest report. KEEP working: no -sender flag.
 NB="$(ls -t "$VAULT/_reviews"/*.md 2>/dev/null | head -1)"
 "$NOTIFIER" -title "Decagon Weekly Review" \
-  -message "Proposals ready — review & tick the changes you approve" \
+  -message "Weekly cleanup done — tap to see what changed" \
   -open "obsidian://open?path=${NB// /%20}"
