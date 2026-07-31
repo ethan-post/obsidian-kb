@@ -17,4 +17,4 @@ Handing a contact from automation (or Tier 1) up to a human or specialist. The i
 
 **See in:** [[cx-infrastructure-guide]] · [[SimplePay Demo Script]] · [[Sutter Health - Decagon Presentation and Demo for Jerry]]
 
-**Related:** [[Deflection]] · [[CX Maturity Curve]]
+**Related:** [[Deflection]] · [[CX Maturity Curve]] · [[CSAT as Leading and Lagging Indicator]]

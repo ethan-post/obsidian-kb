@@ -17,7 +17,7 @@ What makes a *great* AI-agent conversation ([[Conversational Design Training Ses
 4. **Recover when things go wrong** — handle corrections, absorb transcription errors and keep moving, always offer an actionable alternative, know when to [[Escalation|escalate]].
 5. **Show empathy** — acknowledge emotion *and* explain *why* the agent can't help + offer alternatives; frame the agent as on the user's team.
 
-**Design methods:** AOP structure (task overview, [[Guardrails and Guidelines|guidelines]], [[Tools and Integrations|tool calls]], latency optimization) · Conversationality (natural prompting, empathy) · Maintaining context ([[Omnichannel and User Memory|context memory]], informing instructions).
+**Design methods:** [[AOP Section Design|AOP structure]] (task overview, [[Guardrails and Guidelines|guidelines]], [[Tools and Integrations|tool calls]], latency optimization) · Conversationality (natural prompting, empathy) · Maintaining context ([[Omnichannel and User Memory|context memory]], informing instructions).
 
 **The contrarian tactic — push back on the customer:** lead with your best design, don't only mirror present-state constraints, but "read the room" on sensitive flows.
 

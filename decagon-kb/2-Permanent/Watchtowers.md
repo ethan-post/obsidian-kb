@@ -15,4 +15,4 @@ tags:
 
 **See in:** [[SimplePay Demo Script]] (Watchtowers section)
 
-**Related:** [[Glass Box]] · [[Deflection]]
+**Related:** [[Glass Box]] · [[Deflection]] · [[CSAT as Leading and Lagging Indicator]] (getting from a headline metric down to its drivers)

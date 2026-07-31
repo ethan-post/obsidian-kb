@@ -23,8 +23,10 @@ The measurement vocabulary an SE must speak fluently ([[cx-infrastructure-guide]
 | **Cost per Contact** | CX spend / contacts | $1–5 |
 | **Repeat Contact** | Same issue again | <10% |
 
+None of these is a cause — each is a proxy for conditions underneath it. **CSAT** is the clearest case: it reads as a leading *and* a lagging indicator at once ([[CSAT as Leading and Lagging Indicator]]), so quoting the benchmark is only ever the first move.
+
 **Why it matters:** These are the numbers a business case is built on. A "5% improvement in FCR = millions saved." Sutter's ask ([[Sutter Health - Decagon Presentation and Demo for Jerry]]) was explicitly to translate capability into *dollar figures* — revenue generation or cost cutting. In the demo, [[Deflection]] and [[CX Metrics|CSAT]] lift are the outcomes [[Simulations and Evals]] and [[Watchtowers]] are pointed at.
 
 **See in:** [[cx-infrastructure-guide]] (glossary + metrics appendix)
 
-**Related:** [[CX Maturity Curve]] · [[Deflection]] · [[Escalation]]
+**Related:** [[CX Maturity Curve]] · [[Deflection]] · [[Escalation]] · [[CSAT as Leading and Lagging Indicator]]

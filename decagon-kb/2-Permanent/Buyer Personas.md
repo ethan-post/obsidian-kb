@@ -12,7 +12,7 @@ Decagon doesn't sell to one persona but to a coalition — Engineering, Platform
 **Persona → "what's in it for me?"**
 - **Engineering / Platform** — Don't dump more work on my plate. Give me a platform the *business* can mostly own after a one-time setup. → [[Point Solution vs Platform]] · [[Integration Debt]]
 - **Ops** — Give me visibility into core metrics; make it easy to see what's happening and dive in as needed. → [[CX Metrics]] · [[Watchtowers]] · [[Glass Box]]
-- **CX** — Improve my base metrics (CSAT, containment, deflection) and represent the brand consistently and predictably. → [[CX Metrics]] · [[Deflection]]
+- **CX** — Improve my base metrics (CSAT, containment, deflection) and represent the brand consistently and predictably. → [[CX Metrics]] · [[Deflection]] · [[CSAT as Leading and Lagging Indicator]]
 - **C-Suite** — "Do AI." Invest in AI with a leading company that advances org-level goals: lower spend, higher efficiency.
 - **Data** — Give me better data. They gate the enterprise data platforms needed for knowledge retrieval and writeback — position them as an accelerator, not just a guard. → [[Knowledge Base]]
 - **AI leadership** — Governance, and usually team "build it ourselves"; must be convinced why that's the wrong call. → [[Natural Language vs Black-Box Building]] · [[AI Layer vs Rip-and-Replace]]

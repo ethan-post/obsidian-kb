@@ -11,7 +11,7 @@ An **intent** is *what a user wants to do or get done*; a **scenario** is *the s
 
 **See in:** _(none yet — distilled from a raw ramp capture; add a source when one lands)_
 
-**Related:** [[AOP]] · [[Conversation Design Principles]] · [[Conversation Design Doc (CDD)]]
+**Related:** [[AOP]] · [[Conversation Design Principles]] · [[Conversation Design Doc (CDD)]] · [[AOP Scoping]]
 
 ## My take
-Intents are the stable backbone you scope first; scenarios are where the long-tail work — and most of the iteration — actually lives. It mirrors how [[AOP]]s are intent-selected at runtime yet still have to handle whatever scenario the customer arrives with.
+Intents are the stable backbone you scope first; scenarios are where the long-tail work — and most of the iteration — actually lives. That's also why scenario variation belongs *inside* one AOP rather than behind a switch to another ([[AOP Scoping]]). It mirrors how [[AOP]]s are intent-selected at runtime yet still have to handle whatever scenario the customer arrives with.

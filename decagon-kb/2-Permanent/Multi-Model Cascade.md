@@ -14,4 +14,4 @@ Decagon does not use one big model. It runs a **cascade**: fast fine-tuned **sma
 
 **See in:** [[Sutter Health - Decagon Presentation and Demo for Jerry]] (model cascade, Qwen/GLM, fine-tuning) · [[Voice and Voice Agents - An Illustrated Primer]] · [[Fortune 500 Sierra Implementation Observations]] (the "little moat in pure voice" counter-argument)
 
-**Related:** [[Cascaded vs Speech-to-Speech]] · [[Point Solution vs Platform]]
+**Related:** [[Cascaded vs Speech-to-Speech]] · [[Point Solution vs Platform]] · [[Open vs Closed Models]] (*why* the cascade is mostly open-weights: small + fine-tunable isn't sold by the frontier labs)

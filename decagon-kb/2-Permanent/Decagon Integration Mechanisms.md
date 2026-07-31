@@ -24,7 +24,7 @@ How Decagon connects to and authenticates against a customer's systems. This is 
 
 **See in:** [[Decagon Docs — Integrations & Auth]] (product + internal docs, 2026-07-22) · [[Sutter Health - Decagon Presentation and Demo for Jerry]] (tools/automations/API Q&A)
 
-**Related:** [[Tools and Integrations]] · [[Integration Debt]] · [[AI Layer vs Rip-and-Replace]]
+**Related:** [[Tools and Integrations]] · [[Integration Debt]] · [[AI Layer vs Rip-and-Replace]] · [[IVR Integration Patterns]] (open work: which *deployment* pattern to pick on top of a legacy telephony stack)
 
 ## My take
 <!-- Does this "pass the sniff test" for an enterprise platform team? Where's the weakest point (frontend-proxy latency? secret rotation ownership?) — draft your POV here. -->

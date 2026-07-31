@@ -18,10 +18,12 @@ The core Decagon primitive. An AOP is the AI-agent equivalent of a human **SOP**
 - AOPs call [[Tools and Integrations]] and are backed by the [[Knowledge Base]].
 - Bounded by [[Guardrails and Guidelines]].
 - Built and iterated with [[Duet]]; validated with [[Simulations and Evals]].
+- **Internally structured as sections**, which the agent loads per turn — see [[AOP Section Design]] — with [[Coded IFs]] as the last-resort mechanism for hiding one outright.
+- **Scoped per intent cluster**, not per sub-intent — see [[AOP Scoping]].
 
 **See in:** [[SimplePay Demo Script]] (AOP building block) · [[Sutter Health - Decagon Presentation and Demo for Jerry]] (plain-English outbound procedure) · [[cx-infrastructure-guide]] (glossary definition)
 
-**Related:** [[Deflection]] · [[Glass Box]] · [[Omnichannel and User Memory]] · [[Intent vs Scenario]]
+**Related:** [[Deflection]] · [[Glass Box]] · [[Omnichannel and User Memory]] · [[Intent vs Scenario]] · [[AOP Scoping]] · [[AOP Section Design]] · [[Coded IFs]]
 
 ## My Take
 - **Execs/Risk:** "Your procedure on day one. No black-box. Fully auditable."

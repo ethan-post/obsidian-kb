@@ -8,7 +8,7 @@ tags:
 The **systems, processes, and people** that let a company respond to customer issues. Its job is threefold: resolve issues, do it cost-effectively, and build loyalty rather than frustration ([[cx-infrastructure-guide]]).
 
 **The six systems** most orgs assemble piecemeal:
-1. **Contact Routing & Queuing** — Genesys, NICE, Avaya (IVR/chatbot triage → agent queue)
+1. **Contact Routing & Queuing** — Genesys, NICE, Avaya (IVR/chatbot triage → agent queue; how we sit on top of it is open work in [[IVR Integration Patterns]])
 2. **Ticketing & Workflow** — Zendesk, Salesforce Service Cloud, Jira SM
 3. **Knowledge Management** — Confluence, ServiceNow (→ the [[Knowledge Base]] an AI agent needs)
 4. **Workforce Management** — forecast, schedule, adherence

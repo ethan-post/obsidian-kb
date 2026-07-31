@@ -18,4 +18,4 @@ The accumulation of point-to-point connections, manual workarounds, and fragment
 
 **See in:** [[CX Reference Architecture]] (integration patterns, the ⚠️ callout) · [[cx-infrastructure-guide]] · [[Sutter Health - Decagon Presentation and Demo for Jerry]]
 
-**Related:** [[Decagon Integration Mechanisms]] · [[AI Layer vs Rip-and-Replace]] · [[Customer Service Infrastructure]] · [[Point Solution vs Platform]]
+**Related:** [[Decagon Integration Mechanisms]] · [[AI Layer vs Rip-and-Replace]] · [[Customer Service Infrastructure]] · [[Point Solution vs Platform]] · [[IVR Integration Patterns]]

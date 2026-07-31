@@ -2,6 +2,8 @@
 tags:
   - kind/literature
   - domain/cx
+  - domain/strategy
+  - domain/platform
 source: 
 ---
 # Everyone is wrong about open source AI in the enterprise
@@ -50,11 +52,8 @@ Therefore, the share of LLM spend on open source will eventually inflect up but 
 ## Questions this raises
 - Does every other vendor in this space see this the same? Is this a tactical differentiator, or is this just a holistic differentiator based on our understanding and thought leadership?
 
-<!-- If a binary: ![[filename.pdf]] -->
-
 ## 🔗 Related in this vault
-**Concepts:** 
-<!-- permanent notes this touches — [[ ]] · [[ ]] -->
+**Concepts:** [[Open vs Closed Models]] (the idea distilled out of this piece) · [[Multi-Model Cascade]] · [[Voice-to-Voice Latency]] · [[Point Solution vs Platform]] · [[Competitive Landscape]]
 **See also:** [[Home]]
 
 ## My take

@@ -15,4 +15,4 @@ The strategic fault line running through the vault. A **point solution** does on
 
 **See in:** [[Fortune 500 Sierra Implementation Observations]] · [[Sutter Health - Decagon Presentation and Demo for Jerry]]
 
-**Related:** [[AI Layer vs Rip-and-Replace]] · [[Competitive Landscape]] · [[Multi-Model Cascade]]
+**Related:** [[AI Layer vs Rip-and-Replace]] · [[Competitive Landscape]] · [[Multi-Model Cascade]] · [[Open vs Closed Models]]
