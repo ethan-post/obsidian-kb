@@ -17,4 +17,4 @@ How you break an [[AOP]] into **sections** directly determines agent performance
 
 **See in:** _(none yet — distilled from a raw ramp capture on AOP V4 best practices; add a source when one lands)_
 
-**Related:** [[AOP]] · [[AOP Scoping]] · [[Coded IFs]] · [[Conversation Design Principles]]
+**Related:** [[AOP]] · [[AOP Scoping]] · [[Coded IFs]] · [[Conversation Design Principles]] · [[Declarative vs Imperative AOPs]] (the same V4 context budget, spent on *how* instead of *what*)

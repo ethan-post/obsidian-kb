@@ -17,4 +17,4 @@ Testing **before** a conversation reaches live traffic. Decagon generates **bot-
 
 **See in:** [[SimplePay Demo Script]] (Simulations, versioning, traffic split) · [[Sutter Health - Decagon Presentation and Demo for Jerry]] (Duet simulations, golden set) · [[Voice and Voice Agents - An Illustrated Primer]] (§8 Voice AI Evals)
 
-**Related:** [[Watchtowers]] (the runtime/after analog) · [[Duet]]
+**Related:** [[Watchtowers]] (the runtime/after analog) · [[Duet]] · [[Head-to-Head Bakeoffs]] (the honest venue for a vendor comparison — non-prod, golden set, pass/fail) · [[Model Risk Review]]

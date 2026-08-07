@@ -14,4 +14,4 @@ Where to draw the boundary *between* [[AOP]]s: if two things are the **same inte
 
 **See in:** _(none yet — distilled from a raw ramp capture on AOP V4 best practices; add a source when one lands)_
 
-**Related:** [[AOP]] · [[AOP Section Design]] · [[Intent vs Scenario]] · [[Conversation Design Doc (CDD)]]
+**Related:** [[AOP]] · [[AOP Section Design]] · [[Intent vs Scenario]] · [[Conversation Design Doc (CDD)]] · [[Declarative vs Imperative AOPs]]

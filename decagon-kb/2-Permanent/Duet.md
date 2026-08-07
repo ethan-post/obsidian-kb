@@ -16,4 +16,4 @@ Decagon's in-platform AI copilot — *"Claude Code for Decagon"* ([[SimplePay De
 
 **See in:** [[SimplePay Demo Script]] (the "head chef") · [[Sutter Health - Decagon Presentation and Demo for Jerry]] (Duet analysis + bot-to-bot simulation)
 
-**Related:** [[Watchtowers]] · [[Glass Box]] · [[Knowledge Base]]
+**Related:** [[Watchtowers]] · [[Glass Box]] · [[Knowledge Base]] · [[Iterate-Live Demo]] (Duet is what makes the loop short enough to close in front of a live room) · [[Hands-On Product Access]]

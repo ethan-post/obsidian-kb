@@ -20,5 +20,6 @@ tags:
 ## 🔗 Related in this vault
 - Polished demo script: [[SimplePay Demo Script]]
 - Live example: [[Sutter Health - Decagon Presentation and Demo for Jerry]]
-- Discovery frameworks: [[cx-infrastructure-guide]] · [[CX Maturity Curve]]
+- Discovery frameworks: [[cx-infrastructure-guide]] · [[CX Maturity Curve]] · [[Workshop Menu]]
+- How to run the room: [[Iterate-Live Demo]] (solicit criticism, fix it live) · [[Hands-On Product Access]] (what comes *after* the demo) · [[Live Decagon Agents]] (a production agent they can dial from the call)
 - Full map: [[Home]]

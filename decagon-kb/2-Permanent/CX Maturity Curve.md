@@ -16,4 +16,4 @@ The predictable four-stage path orgs follow ([[cx-infrastructure-guide]]). Knowi
 
 **See in:** [[cx-infrastructure-guide]] (Part 2)
 
-**Related:** [[Customer Service Infrastructure]] · [[CX Metrics]] · [[AI Layer vs Rip-and-Replace]] · [[Natural Language vs Black-Box Building]]
+**Related:** [[Customer Service Infrastructure]] · [[CX Metrics]] · [[AI Layer vs Rip-and-Replace]] · [[Natural Language vs Black-Box Building]] · [[Workshop Menu]] (the session format that runs this discovery) · [[Customer Readiness as Rate Limiter]] (stage read ≈ readiness read)

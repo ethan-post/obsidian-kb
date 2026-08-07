@@ -20,4 +20,6 @@ The **blueprint for an [[AOP]]** — the artifact produced *before* building an 
 
 **See in:** [[Conversational Design Training Session]] (source deck) · applied downstream in [[AOP]] · [[Demo Prep Skeleton]] (POV/scoping)
 
-**Related:** [[Conversation Design Principles]] · [[Duet]] · [[Deflection]]
+**Where the inputs come from:** the six inputs above are exactly what a structured discovery/solutioning session is for — see [[Workshop Menu]]. A CDD written without them is [[Customer Readiness as Rate Limiter|the "build proceeds on bad assumptions"]] failure waiting to happen.
+
+**Related:** [[Conversation Design Principles]] · [[Duet]] · [[Deflection]] · [[Workshop Menu]] · [[Customer Readiness as Rate Limiter]]

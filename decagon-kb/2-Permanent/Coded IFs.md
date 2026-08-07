@@ -14,7 +14,8 @@ A **coded IF** is a *hiding* mechanism inside an [[AOP]]: it suppresses a sectio
 **Relationship to the neighbours:**
 - Different from [[Guardrails and Guidelines]]: guardrails *gate the output* at runtime via [[Supervisor Models]]; a coded IF gates what the agent can even see.
 - Different from [[AOP Section Design]]: section structure is about *when* content loads for performance; a coded IF is about *whether* it exists at all for this user.
+- It is the one place the **imperative** style is still correct in a declarative V4 AOP ([[Declarative vs Imperative AOPs]]) — which is exactly why reaching for it too often is a smell.
 
 **See in:** _(none yet — distilled from a raw ramp capture on AOP V4 best practices; add a source when one lands)_
 
-**Related:** [[AOP]] · [[AOP Section Design]] · [[Guardrails and Guidelines]] · [[Tools and Integrations]]
+**Related:** [[AOP]] · [[AOP Section Design]] · [[Guardrails and Guidelines]] · [[Tools and Integrations]] · [[Declarative vs Imperative AOPs]]

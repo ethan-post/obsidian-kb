@@ -15,11 +15,13 @@ Decagon doesn't sell to one persona but to a coalition — Engineering, Platform
 - **CX** — Improve my base metrics (CSAT, containment, deflection) and represent the brand consistently and predictably. → [[CX Metrics]] · [[Deflection]] · [[CSAT as Leading and Lagging Indicator]]
 - **C-Suite** — "Do AI." Invest in AI with a leading company that advances org-level goals: lower spend, higher efficiency.
 - **Data** — Give me better data. They gate the enterprise data platforms needed for knowledge retrieval and writeback — position them as an accelerator, not just a guard. → [[Knowledge Base]]
-- **AI leadership** — Governance, and usually team "build it ourselves"; must be convinced why that's the wrong call. → [[Natural Language vs Black-Box Building]] · [[AI Layer vs Rip-and-Replace]]
+- **AI leadership** — Governance, and usually team "build it ourselves"; must be convinced why that's the wrong call. In regulated verticals this persona owns (or convenes) the [[Model Risk Review]]. → [[Natural Language vs Black-Box Building]] · [[AI Layer vs Rip-and-Replace]] · [[Model Risk Review]]
 
 **See in:** _(none yet — distilled from a raw ramp capture; add a source when one lands)_
 
-**Related:** [[Competitive Landscape]] · [[Point Solution vs Platform]] · [[AI Layer vs Rip-and-Replace]] · [[CX Metrics]]
+**One persona that isn't on this list yet:** the **dedicated AI program lead**. Not a buyer — the person on the customer side who makes the pilot happen. [[Customer Readiness as Rate Limiter]] puts it bluntly: no dedicated AI program lead, no deal worth scoping.
+
+**Related:** [[Competitive Landscape]] · [[Point Solution vs Platform]] · [[AI Layer vs Rip-and-Replace]] · [[CX Metrics]] · [[Model Risk Review]] · [[Customer Readiness as Rate Limiter]] · [[Iterate-Live Demo]]
 
 ## My take
-Open questions to close next: who are the typical influencers, coaches, champions, and detractors in a healthcare deal? The budget holder (CIO) is known; the human map around them isn't.
+Open questions to close next: who are the typical influencers, coaches, champions, and detractors in a healthcare deal? The budget holder (CIO) is known; the human map around them isn't. That's the same gap the "technical champion building program" ask in [[Field Enablement Asks]] is aimed at.

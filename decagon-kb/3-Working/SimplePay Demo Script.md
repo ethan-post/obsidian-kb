@@ -141,6 +141,8 @@ The canonical demo narrative — "start with the finished dish (voice call), the
 **QA (before / during / after):** [[Simulations and Evals]] · [[Watchtowers]] · [[Duet]]
 **Outcomes framed:** [[Deflection]] (Chime 30→70%) · [[Escalation]] (the three pillars: automate real work / safety & scale / rapid iteration)
 
+**How to run it live:** [[Iterate-Live Demo]] — the third pillar ("rapid iteration") is the one you can't assert, only demonstrate: ask the room for one criticism each, then fix it in front of them. [[Hands-On Product Access]] is the follow-through.
+
 **Compare the real calls:** [[Sutter Health - Decagon Presentation and Demo for Jerry]] (same motion, live, healthcare) · [[Demo Prep Skeleton]] (the prep skeleton)
 **Foundational context:** [[cx-infrastructure-guide]] · full map at [[Home]]
 

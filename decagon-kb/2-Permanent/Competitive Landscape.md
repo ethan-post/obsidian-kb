@@ -13,8 +13,10 @@ A running map of who Decagon is compared against and the angle for each. Grows a
 
 **Hiro/"Hyro"** — legacy, deterministic ("list of 97 topics"), not really generative. Low threat; the SE just needs enough to say "why not Hiro."
 
-**The meta-pattern:** in healthcare, buyers follow peer stories — *"here's why they didn't do it"* — and only **Epic** reference stories land (Cerner won't fly).
+**The meta-pattern:** in healthcare, buyers follow peer stories — *"here's why they didn't do it"* — and only **Epic** reference stories land (Cerner won't fly). That's the pressure behind the referenceable-logo ask in [[Field Enablement Asks]]; [[Live Decagon Agents]] is the cheap, already-public version of proof.
+
+**How the evaluation gets run matters as much as the comparison itself:** a live parallel bakeoff halves the customer's attention and rewards whoever demos best out of the box rather than whoever iterates fastest — see [[Head-to-Head Bakeoffs]].
 
 **See in:** [[Fortune 500 Sierra Implementation Observations]] · [[Sutter Health - Decagon Presentation and Demo for Jerry]]
 
-**Related:** [[Point Solution vs Platform]] · [[AI Layer vs Rip-and-Replace]] · [[Multi-Model Cascade]] · [[Buyer Personas]] · [[Open vs Closed Models]]
+**Related:** [[Point Solution vs Platform]] · [[AI Layer vs Rip-and-Replace]] · [[Multi-Model Cascade]] · [[Buyer Personas]] · [[Open vs Closed Models]] · [[Head-to-Head Bakeoffs]] · [[Iterate-Live Demo]]

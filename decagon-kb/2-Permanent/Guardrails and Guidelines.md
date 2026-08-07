@@ -16,4 +16,4 @@ tags:
 
 **See in:** [[SimplePay Demo Script]] (Guidelines & Guardrails building block) · [[Sutter Health - Decagon Presentation and Demo for Jerry]] (pre-built healthcare guardrails, "no medical advice")
 
-**Related:** [[Simulations and Evals]] · [[Deflection]] · [[Coded IFs]] (the blunter, deterministic alternative — hides content instead of gating output)
+**Related:** [[Simulations and Evals]] · [[Deflection]] · [[Coded IFs]] (the blunter, deterministic alternative — hides content instead of gating output) · [[Declarative vs Imperative AOPs]] (guardrails constrain output without scripting the path) · [[Model Risk Review]] (guardrails are a primary exhibit in one)

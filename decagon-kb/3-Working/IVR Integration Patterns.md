@@ -32,4 +32,6 @@ tags:
 ## 🔗 Related in this vault
 - Concepts: [[Decagon Integration Mechanisms]] · [[Integration Debt]] · [[AI Layer vs Rip-and-Replace]] · [[Customer Service Infrastructure]] · [[Tools and Integrations]]
 - Sources to mine: [[cx-infrastructure-guide]] · [[CX Reference Architecture]] · [[Sutter Health - Decagon Presentation and Demo for Jerry]]
-- Full map: [[Home]]
+- Sibling work items: [[Field Enablement Asks]] · [[Live Decagon Agents]]
+- Where to run the discovery for ask 3: the **Technical Systems Exploration** session in [[Workshop Menu]]
+- Full map: [[Home]] · [[Platform MOC]] · [[Strategy MOC]]

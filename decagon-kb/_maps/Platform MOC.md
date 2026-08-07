@@ -14,6 +14,7 @@ Map of content for **`domain/platform`** — Decagon platform mechanics. Spun up
 - [[Omnichannel and User Memory]] — one engine and one memory across voice/chat/SMS/email.
 
 ## 2. How an AOP is built (the craft inside the primitive)
+- [[Declarative vs Imperative AOPs]] — the V2 → V4 shift: state *what*, not *how*. Start here; it governs everything below.
 - [[AOP Scoping]] — where to draw the boundary *between* AOPs: one intent cluster, one AOP.
 - [[AOP Section Design]] — how to lay sections out *inside* an AOP; section loading makes this a context-budget decision.
 - [[Coded IFs]] — the deterministic last resort: hide a section or node outright.
@@ -37,4 +38,4 @@ Map of content for **`domain/platform`** — Decagon platform mechanics. Spun up
 ## Open work
 - [[IVR Integration Patterns]] — how Decagon deploys on top of an existing IVR/CCaaS stack. Still a `3-Working/` stub with no POV attached.
 
-**See also:** [[Home]] · [[Vault Conventions]]
+**See also:** [[Home]] · [[Strategy MOC]] (the sibling map — positioning and field motion) · [[Vault Conventions]]

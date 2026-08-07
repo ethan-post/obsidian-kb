@@ -13,4 +13,4 @@ The agent's **reference library** — reliable, verified answers pulled from the
 
 **See in:** [[SimplePay Demo Script]] (Knowledge building block) · [[Sutter Health - Decagon Presentation and Demo for Jerry]] (knowledge + AOP layering) · [[cx-infrastructure-guide]] (Knowledge Management system)
 
-**Related:** [[Simulations and Evals]] · [[Escalation]]
+**Related:** [[Simulations and Evals]] · [[Escalation]] · [[Live Decagon Agents]] (retrieval running in public production — the Ticketmaster line)

@@ -18,4 +18,4 @@ Decagon's positioning as a **glass box, not a black box**: visibility not just i
 
 **See in:** [[SimplePay Demo Script]] (Trace View) · [[Sutter Health - Decagon Presentation and Demo for Jerry]] (forensic per-message detail, audit log)
 
-**Related:** [[Watchtowers]] · [[Supervisor Models]] · [[Duet]]
+**Related:** [[Watchtowers]] · [[Supervisor Models]] · [[Duet]] · [[Model Risk Review]] (auditability is what a reviewer actually wants to see)

@@ -542,7 +542,7 @@ The most concept-dense artifact in the vault — a real healthcare demo touching
 
 **Voice tech Jerry probed:** [[Voice-to-Voice Latency]] · [[Cascaded vs Speech-to-Speech]] (his "TTS or speech-to-speech?" question)
 
-**Strategy & the deal:** [[AI Layer vs Rip-and-Replace]] (the core thesis Mike sold) · [[Point Solution vs Platform]] (Epic-first, vendor proliferation) · [[Natural Language vs Black-Box Building]] (the anti-Sierra wedge) · [[Competitive Landscape]] (Epic / Sierra / Hiro) · [[Deflection]] · [[Escalation]]
+**Strategy & the deal:** [[AI Layer vs Rip-and-Replace]] (the core thesis Mike sold) · [[Point Solution vs Platform]] (Epic-first, vendor proliferation) · [[Natural Language vs Black-Box Building]] (the anti-Sierra wedge) · [[Competitive Landscape]] (Epic / Sierra / Hiro) · [[Deflection]] · [[Escalation]] · [[Hands-On Product Access]] (Mike's closing promise: *"when we do let you get hands on keyboard with the product, which will happen much faster than the days of buying software in the past"*)
 
 **Cross-reference:** [[Fortune 500 Sierra Implementation Observations]] (the competitor Jerry still must evaluate) · [[cx-infrastructure-guide]] · [[SimplePay Demo Script]] (the polished cooking-show version of this demo motion) · [[Demo Prep Skeleton]] (demo-prep skeleton)
 
