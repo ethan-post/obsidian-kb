@@ -18,7 +18,9 @@ Model choice is a function of **use-case maturity**, not ideology or cost. A new
 
 **See in:** [[Everyone is wrong about open source AI in the enterprise]] (Jesse Zhang, 7/6/2026)
 
-**Related:** [[Multi-Model Cascade]] · [[Voice-to-Voice Latency]] · [[Point Solution vs Platform]] · [[Competitive Landscape]] · [[Model Risk Review]] (the "which models run where, and why" answer a regulated buyer requires)
+**The argument turned against vendors:** if what matters is a model fine-tuned on your own distribution, a buyer with deep proprietary domain data can conclude the logical move is to build rather than buy — that's exactly the Hims argument ([[Closed-Loop Data as Moat]] · [[In-House Build as Competitor]]). This note and that one are the same economics read from opposite sides of the table. *— Added 2026-09-04.*
+
+**Related:** [[Multi-Model Cascade]] · [[Voice-to-Voice Latency]] · [[Point Solution vs Platform]] · [[Competitive Landscape]] · [[Model Risk Review]] (the "which models run where, and why" answer a regulated buyer requires) · [[Closed-Loop Data as Moat]] · [[In-House Build as Competitor]]
 
 ## My take
 This speaks to the value of open-source models, fine-tuning, and the ability to dramatically configure model behavior around a use case. It also verifies that Decagon as a platform is mature enough to understand the trade-offs between open and closed source. The reality is we use **both** — each purpose-built for the task at hand.

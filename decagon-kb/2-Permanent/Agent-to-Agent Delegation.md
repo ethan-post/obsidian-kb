@@ -24,11 +24,13 @@ The tool sends a params object — an intent plus its inputs — as a JSON-RPC c
 
 **And the uncomfortable read, worth having an answer ready for:** if the customer's orchestrator makes the decisions and executes the actions, what exactly is Decagon doing? The honest answer is the part that's hard — the conversation: [[Conversation Design Principles|design]], [[Voice-to-Voice Latency|latency]], [[Guardrails and Guidelines|guardrails]], [[Supervisor Models|supervision]], [[Glass Box|traceability]], and iteration speed. That's a strong answer, but it is a *different* answer from "we automate your workflows," and it lands differently with a [[Buyer Personas|technical buyer]] who owns the orchestrator.
 
+**Who this wins:** the enterprise that has already built its own agent platform — which is the same buyer described in [[In-House Build as Competitor]]. A2A is the reframe that turns that buyer from a displacement fight into an additive purchase, and it's why an unprompted "bot to bot" ask in discovery is worth chasing rather than deflecting ([[Vendor Tells in Discovery]]).
+
 **Distinguish from AOP switching.** A single Decagon agent flexing across many AOPs in one conversation is *not* agent-to-agent hand-off — that's intent-selected routing inside one agent ([[AOP]]). A2A is delegation *out* of Decagon to a system Decagon doesn't own. Two different mechanisms, easy to conflate because the word "agent" does double duty.
 
 **See in:** [[AA Flight Cancel — Tools Enablement Workshop]] ("Decagon uses tools to interact with the A2A layer"; "GraphQL and A2A — two protocols behind the cancel-flight tools"; the two A2A tool demos)
 
-**Related:** [[Tools and Integrations]] · [[Decagon Integration Mechanisms]] · [[AI Layer vs Rip-and-Replace]] · [[AOP]] · [[Point Solution vs Platform]] · [[Competitive Landscape]] · [[Integration Debt]]
+**Related:** [[Tools and Integrations]] · [[Decagon Integration Mechanisms]] · [[AI Layer vs Rip-and-Replace]] · [[AOP]] · [[Point Solution vs Platform]] · [[Competitive Landscape]] · [[Integration Debt]] · [[In-House Build as Competitor]] · [[Vendor Tells in Discovery]] · [[Closed-Loop Data as Moat]]
 
 ## My take
 <!-- Is A2A a moat or a commoditiser? It wins the deal where the customer already has an agent platform,

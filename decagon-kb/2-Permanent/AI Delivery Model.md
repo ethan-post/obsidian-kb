@@ -28,7 +28,7 @@ It's also the direct contrast with the [[Fortune 500 Sierra Implementation Obser
 
 **See in:** [[Decagon Value Framework]] (AI Delivery Model differentiator; "Experience, Guidance, and Deep Partnership" under How We Do It / Better)
 
-**Related:** [[Differentiator Types]] · [[Customer Readiness as Rate Limiter]] · [[Hands-On Product Access]] · [[Workshop Menu]] · [[Field Enablement Asks]] · [[Natural Language vs Black-Box Building]] · [[Competitive Landscape]] · [[Reference Proof Points]] · [[Trap-Setting Questions]]
+**Related:** [[Differentiator Types]] · [[Customer Readiness as Rate Limiter]] · [[Hands-On Product Access]] · [[Workshop Menu]] · [[Field Enablement Asks]] · [[Natural Language vs Black-Box Building]] · [[Competitive Landscape]] · [[Reference Proof Points]] · [[Trap-Setting Questions]] · [[In-House Build as Competitor]] (the delivery model is the counter-proposal to "we'll build it")
 
 ## My take
 <!-- The readiness assessment described here is essentially the discovery workshop menu you already sketched.

@@ -15,4 +15,6 @@ The strategic fault line running through the vault. A **point solution** does on
 
 **See in:** [[Fortune 500 Sierra Implementation Observations]] · [[Sutter Health - Decagon Presentation and Demo for Jerry]]
 
-**Related:** [[AI Layer vs Rip-and-Replace]] · [[Competitive Landscape]] · [[Multi-Model Cascade]] · [[Open vs Closed Models]] · [[Head-to-Head Bakeoffs]] (a narrow parallel bakeoff scores the point solution, not the platform)
+**The consolidation instinct's endpoint is building:** a buyer who resents a garden of overlapping vendors can consolidate onto a platform *or* onto themselves — see [[In-House Build as Competitor]]. The platform story has to beat both.
+
+**Related:** [[AI Layer vs Rip-and-Replace]] · [[Competitive Landscape]] · [[Multi-Model Cascade]] · [[Open vs Closed Models]] · [[Head-to-Head Bakeoffs]] (a narrow parallel bakeoff scores the point solution, not the platform) · [[In-House Build as Competitor]]

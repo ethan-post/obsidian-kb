@@ -15,4 +15,4 @@ Decagon's central architectural thesis: sit as an **AI/agent layer *above* the e
 
 **See in:** [[Sutter Health - Decagon Presentation and Demo for Jerry]] · [[cx-infrastructure-guide]] (AI Overlay attempt) · [[Fortune 500 Sierra Implementation Observations]] (consolidation pressure)
 
-**Related:** [[Decagon Integration Mechanisms]] · [[Point Solution vs Platform]] · [[Competitive Landscape]]
+**Related:** [[Decagon Integration Mechanisms]] · [[Point Solution vs Platform]] · [[Competitive Landscape]] · [[Agent-to-Agent Delegation]] (the same thesis one tier up — sit above the customer's *agents*, not just their systems) · [[In-House Build as Competitor]]

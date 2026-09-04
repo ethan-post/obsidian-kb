@@ -13,7 +13,9 @@ tags:
 
 **See in:** _(none yet — distilled from a raw ramp capture on production pilot guidelines dated 2026-08-04; add a source when one lands)_
 
-**Related:** [[Customer Readiness as Rate Limiter]] · [[Competitive Landscape]] · [[Simulations and Evals]] · [[Iterate-Live Demo]] · [[Point Solution vs Platform]]
+**The option that isn't on the scoreboard:** "build it ourselves" is often the third entrant in a bakeoff and is never scored like one — it gets judged on a roadmap while the vendors get judged on a two-week pilot. See [[In-House Build as Competitor]].
+
+**Related:** [[Customer Readiness as Rate Limiter]] · [[Competitive Landscape]] · [[Simulations and Evals]] · [[Iterate-Live Demo]] · [[Point Solution vs Platform]] · [[In-House Build as Competitor]] · [[Vendor Tells in Discovery]]
 
 ## My take
 <!-- When the customer insists on a parallel bakeoff anyway, what are the terms worth negotiating for? -->

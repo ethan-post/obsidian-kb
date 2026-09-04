@@ -41,7 +41,7 @@ tags:
 ## Tech
 | Customer | Problem | Result |
 |---|---|---|
-| **Notion** | 1M+ inquiries/year; retrofitted chatbots weren't viable; ran a thorough RFP after weighing build vs buy | **2x deflection vs previous vendors**, **3.4% ask-for-human rate**, **identical CSAT across AI and human agents** |
+| **Notion** | 1M+ inquiries/year; retrofitted chatbots weren't viable; ran a thorough RFP after weighing [[In-House Build as Competitor|build vs buy]] | **2x deflection vs previous vendors**, **3.4% ask-for-human rate**, **identical CSAT across AI and human agents** |
 | **Deutsche Telekom** | (Used as a discovery contrast, not a named win) Internal team hit a containment ceiling after 18 months | Decagon "eclipsed it in a few days" |
 
 ## Enterprise partnerships named
@@ -56,6 +56,7 @@ tags:
 - **Match the proof to the [[Value Drivers|value driver]] the buyer ranked first**, not to the vertical. Chime and Notion are CX/quality stories; Curology and Rippling are TCO stories; Hertz, Hunter Douglas and Block are revenue stories ([[AI Concierge]]); Affirm and SimplePractice are risk stories ([[Enterprise Readiness]]).
 - In healthcare, only **peer** references land ([[Competitive Landscape]]) — SimplePractice and Oura are the closest available, and neither is a health *system*. That gap is real and is part of ask 3 in [[Field Enablement Asks]].
 - **Ada displacement (Wealthsimple)** is the one competitive displacement with a number attached. Worth remembering for [[Competitive Landscape]].
+- **Deutsche Telekom is the anti-build proof point** — an internal team that hit a containment ceiling after 18 months. It's the only row here that speaks directly to [[In-House Build as Competitor]], which makes it disproportionately useful; get permission to use it by name if you can.
 - Go-live speeds are the most reusable class of number here — 1 week (Hunter Douglas), ~1 month (Avis, Hertz at 6 weeks), 7 weeks (Mercado Libre) — because speed is what [[Differentiator Types|a mostly-Comparative differentiator set]] actually competes on.
 
 ## Open questions

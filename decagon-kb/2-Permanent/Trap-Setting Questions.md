@@ -29,7 +29,7 @@ That closing answer is a decision criterion the buyer wrote, and it happens to d
 
 **See in:** [[Decagon Value Framework]] (Trap-Setting Questions on each of the seven differentiator cards)
 
-**Related:** [[Value Drivers]] · [[Differentiator Types]] · [[Buyer Personas]] · [[Workshop Menu]] (discovery sessions are where these get asked) · [[Competitive Landscape]] · [[Customer Readiness as Rate Limiter]] · [[Iterate-Live Demo]]
+**Related:** [[Value Drivers]] · [[Differentiator Types]] · [[Buyer Personas]] · [[Workshop Menu]] (discovery sessions are where these get asked) · [[Competitive Landscape]] · [[Customer Readiness as Rate Limiter]] · [[Iterate-Live Demo]] · [[Vendor Tells in Discovery]] (the passive counterpart — steering vs. listening)
 
 ## My take
 <!-- Which of these do you actually reach for in a first call? Loading seven differentiators' worth of traps is

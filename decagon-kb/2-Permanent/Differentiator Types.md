@@ -18,11 +18,11 @@ Each differentiator is then explained through four things: the differentiator it
 
 The two things that *are* closest to Unique are also telling: a research lab producing fine-tuned CX-specific models ([[Open vs Closed Models]]) and a delivery model. Neither is a feature. Both are hard to copy for structural reasons rather than technical ones.
 
-**The corollary for competitive work:** treat [[Competitive Landscape]] entries as claims about *where a competitor is today*, not permanent facts — a Comparative differentiator can be closed by a competitor's next release, so the defensibility section (real customers, real numbers) does more work than the description does. See [[Reference Proof Points]].
+**The corollary for competitive work:** treat [[Competitive Landscape]] entries as claims about *where a competitor is today*, not permanent facts — and note that the mostly-Comparative grading is hardest to defend against a buyer who builds ([[In-House Build as Competitor]]), because "better than the alternatives" does not answer "better than us" — a Comparative differentiator can be closed by a competitor's next release, so the defensibility section (real customers, real numbers) does more work than the description does. See [[Reference Proof Points]].
 
 **See in:** [[Decagon Value Framework]] (Overview — "What are Differentiators?"; the type label on each of the seven cards)
 
-**Related:** [[Value Drivers]] · [[Trap-Setting Questions]] · [[Competitive Landscape]] · [[Point Solution vs Platform]] · [[Iterate-Live Demo]] · [[Head-to-Head Bakeoffs]] · [[Reference Proof Points]] · [[AI Delivery Model]]
+**Related:** [[Value Drivers]] · [[Trap-Setting Questions]] · [[Competitive Landscape]] · [[Point Solution vs Platform]] · [[Iterate-Live Demo]] · [[Head-to-Head Bakeoffs]] · [[Reference Proof Points]] · [[AI Delivery Model]] · [[In-House Build as Competitor]] · [[Closed-Loop Data as Moat]]
 
 ## My take
 <!-- If nothing is Unique, the pitch is execution. Is that a comfortable thing to believe internally, and does it

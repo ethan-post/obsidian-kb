@@ -20,6 +20,8 @@ The primary competitive-intel artifact. Read it as *ammunition* for two argument
 
 **Same story from the buyer's chair:** [[Sutter Health - Decagon Presentation and Demo for Jerry]] (Jerry is Epic-first, fears vendor proliferation, and has Sierra in-house → "why not just use Sierra?").
 
+**The sequel, from a customer who left:** [[Hims CEO on Building Clinical AI In-House]] — same vendor, but the exit is to an internal build rather than to Google. Where this note says the consolidation endpoint is a bigger platform, that one says it can be the buyer themselves ([[In-House Build as Competitor]] · [[Closed-Loop Data as Moat]]).
+
 **Concept map:** [[Competitive Landscape]] · [[Multi-Model Cascade]] (the "moat in voice" counter-claim) · [[AI Layer vs Rip-and-Replace]] · [[Home]]
 
 ## My take

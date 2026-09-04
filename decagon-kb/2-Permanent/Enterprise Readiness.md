@@ -24,7 +24,7 @@ tags:
 
 **See in:** [[Decagon Value Framework]] (Enterprise Readiness differentiator; Mitigate Risks value driver; "Guardrails and Enterprise Readiness" under How We Do It / Better)
 
-**Related:** [[Model Risk Review]] · [[Guardrails and Guidelines]] · [[Supervisor Models]] · [[Glass Box]] · [[Workspaces and Environment Promotion]] · [[Decagon Integration Mechanisms]] · [[Value Drivers]] · [[Buyer Personas]] · [[Open vs Closed Models]]
+**Related:** [[Model Risk Review]] · [[Guardrails and Guidelines]] · [[Supervisor Models]] · [[Glass Box]] · [[Workspaces and Environment Promotion]] · [[Decagon Integration Mechanisms]] · [[Value Drivers]] · [[Buyer Personas]] · [[Open vs Closed Models]] · [[In-House Build as Competitor]] (this is the part of the build a team never prices)
 
 ## My take
 <!-- VPC deployment is the biggest one here and it barely gets mentioned in the demo motion. Worth leading with

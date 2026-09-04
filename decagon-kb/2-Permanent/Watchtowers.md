@@ -15,4 +15,4 @@ tags:
 
 **See in:** [[SimplePay Demo Script]] (Watchtowers section)
 
-**Related:** [[Glass Box]] · [[Deflection]] · [[CSAT as Leading and Lagging Indicator]] (getting from a headline metric down to its drivers) · [[Model Risk Review]] (100% coverage, not sampling, is the answer to "how do you know?")
+**Related:** [[Glass Box]] · [[Deflection]] · [[CSAT as Leading and Lagging Indicator]] (getting from a headline metric down to its drivers) · [[Model Risk Review]] (100% coverage, not sampling, is the answer to "how do you know?") · [[Closed-Loop Data as Moat]] (rubric scores across every conversation are the outcome signal that closes the loop)
